@@ -1,8 +1,12 @@
 # Full Stack Web Development Internship
 
-Portfolio and project work for Abdullah Zafar, a four-week full-stack web development internship.
+Portfolio and project work for Abdullah Zafar.
 
 GitHub profile: https://github.com/AbdullahZafar9
+
+Repository: https://github.com/AbdullahZafar9/Datheon_Full_Stack_Web_Development_Internship
+
+Live site: https://datheon-full-stack-web-development-tau.vercel.app/
 
 ## Task 1 — Personal portfolio
 
@@ -10,8 +14,12 @@ Path: `task-01-portfolio`
 
 A one-page portfolio with semantic HTML, a responsive layout, a light and dark theme, a mobile menu, smooth scrolling, project detail dialogs, and a downloadable CV.
 
-Open `task-01-portfolio/index.html` in a browser.
+Live page: https://datheon-full-stack-web-development-tau.vercel.app/task-01-portfolio/
 
-The Vercel project uses this repository root. The portfolio is served at `/task-01-portfolio/`.
+## Task 2 — Task manager
 
-Live site: https://datheon-full-stack-web-development-tau.vercel.app/
+Path: `task-02-task-manager`
+
+A task list with create, edit, delete, categories, due dates, search, status filters, drag reordering, and browser storage so tasks stay after a refresh.
+
+Live page: https://datheon-full-stack-web-development-tau.vercel.app/task-02-task-manager/

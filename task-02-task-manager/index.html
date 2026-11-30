@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Task manager — Abdullah Zafar</title>
+  <meta name="description" content="A task list with categories, due dates, filters, and browser storage.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,650&family=Outfit:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#task-list">Skip to tasks</a>
+
+  <main class="app">
+    <header class="top">
+      <div>
+        <p class="kicker">Abdullah Zafar</p>
+        <h1>Tasks</h1>
+      </div>
+      <p id="summary" class="summary">No open tasks</p>
+    </header>
+
+    <form id="task-form" class="composer">
+      <label class="grow">
+        <span>Task</span>
+        <input name="title" type="text" maxlength="140" required placeholder="What needs doing?">
+      </label>
+      <label>
+        <span>Category</span>
+        <select name="category">
+          <option>Work</option>
+          <option>Personal</option>
+          <option>Study</option>
+        </select>
+      </label>
+      <label>
+        <span>Due</span>
+        <input name="due" type="date">
+      </label>
+      <button class="add" type="submit">Add task</button>
+    </form>
+
+    <div class="toolbar">
+      <label class="search">
+        <span class="visually-hidden">Search tasks</span>
+        <input id="search" type="search" placeholder="Search">
+      </label>
+      <div class="filters" role="group" aria-label="Status">
+        <button type="button" data-status="all" aria-pressed="true">All</button>
+        <button type="button" data-status="active" aria-pressed="false">Active</button>
+        <button type="button" data-status="done" aria-pressed="false">Completed</button>
+      </div>
+      <div class="filters" role="group" aria-label="Category">
+        <button type="button" data-category="all" aria-pressed="true">Any</button>
+        <button type="button" data-category="Work" aria-pressed="false">Work</button>
+        <button type="button" data-category="Personal" aria-pressed="false">Personal</button>
+        <button type="button" data-category="Study" aria-pressed="false">Study</button>
+      </div>
+    </div>
+
+    <p id="empty" class="empty" hidden>Nothing here yet.</p>
+    <ul id="task-list" class="list"></ul>
+  </main>
+
+  <dialog id="edit-dialog" aria-labelledby="edit-title">
+    <form id="edit-form" method="dialog">
+      <h2 id="edit-title">Edit task</h2>
+      <label>
+        Task
+        <input name="title" type="text" maxlength="140" required>
+      </label>
+      <label>
+        Category
+        <select name="category">
+          <option>Work</option>
+          <option>Personal</option>
+          <option>Study</option>
+        </select>
+      </label>
+      <label>
+        Due
+        <input name="due" type="date">
+      </label>
+      <div class="dialog-actions">
+        <button type="button" class="ghost" id="cancel-edit">Cancel</button>
+        <button type="submit" class="add">Save</button>
+      </div>
+    </form>
+  </dialog>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
