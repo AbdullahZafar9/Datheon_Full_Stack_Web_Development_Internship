@@ -334,68 +334,19 @@ section { padding: 2.6rem 0; }
 
 .project { overflow: hidden; }
 
-.preview {
-  padding: 0.85rem;
-  min-height: 9.5rem;
-  background:
-    linear-gradient(160deg, rgba(31, 106, 82, 0.16), transparent 60%),
-    var(--bg);
+.project-banner {
+  width: 100%;
+  height: 12.5rem;
+  object-fit: cover;
+  object-position: center top;
   border-bottom: 1px solid var(--line);
+  background: #111;
 }
 
-.preview-bar { display: flex; gap: 0.35rem; }
-.preview-bar i {
-  width: 0.55rem;
-  height: 0.55rem;
-  border-radius: 50%;
-  background: var(--line);
-  display: block;
-}
-
-.preview-lines { display: grid; gap: 0.45rem; margin-top: 1rem; }
-.preview-lines span,
-.preview-block,
-.preview-grid span,
-.preview-checks li {
-  display: block;
-  background: color-mix(in srgb, var(--ink) 12%, var(--bg-elev));
-  border-radius: 999px;
-}
-
-.preview-lines span { height: 0.45rem; }
-.preview-lines span:first-child { width: 72%; }
-.preview-lines span:nth-child(2) { width: 48%; }
-.preview-block {
-  height: 2.4rem;
-  margin-top: 0.9rem;
-  border-radius: 0.6rem;
-  width: 70%;
-  background: var(--accent);
-  opacity: 0.85;
-}
-
-.preview-checks { list-style: none; margin: 1rem 0 0; padding: 0; display: grid; gap: 0.5rem; }
-.preview-checks li { height: 0.7rem; width: 80%; border-radius: 0.4rem; }
-.preview-checks li:nth-child(2) { width: 64%; }
-.preview-temp {
-  margin-top: 0.8rem;
-  font-family: var(--serif);
-  font-size: 3rem;
-  line-height: 1;
-  color: var(--accent);
-}
-
-.preview-grid {
-  margin-top: 1rem;
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 0.45rem;
-}
-.preview-grid span { height: 2.1rem; border-radius: 0.45rem; }
-
-.preview-tasks { background: linear-gradient(160deg, rgba(196, 92, 38, 0.16), transparent 62%), var(--bg); }
-.preview-weather { background: linear-gradient(160deg, rgba(61, 126, 190, 0.18), transparent 62%), var(--bg); }
-.preview-store { background: linear-gradient(160deg, rgba(31, 106, 82, 0.12), transparent 40%), var(--bg); }
+.banner-vignette { object-position: center 42%; }
+.banner-singlecart { object-position: center 22%; }
+.banner-urban { object-position: center 30%; }
+.banner-skin { object-position: center; }
 
 .project-body { padding: 1rem 1rem 1.1rem; }
 .project-body > p:last-of-type { color: var(--muted); margin-bottom: 0.8rem; }
