@@ -3,104 +3,159 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Abdullah Zafar — Internship work</title>
-  <meta name="description" content="Full stack web development internship work by Abdullah Zafar.">
+  <title>Datheon — Internship work</title>
+  <meta name="description" content="Datheon full stack web development internship work by Abdullah Zafar.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,650&family=Outfit:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
   <style>
     :root {
-      --bg: #f3eee4;
-      --ink: #1d1a16;
-      --muted: #5e584e;
-      --line: #e3d9c8;
-      --card: #fffaf3;
+      --ink: #10241c;
+      --muted: #5c6b64;
+      --line: #d7e4dc;
+      --card: #ffffff;
+      --bg: #f4f7f5;
       --accent: #1f6a52;
     }
     * { box-sizing: border-box; }
     body {
       margin: 0;
       min-height: 100vh;
-      background: var(--bg);
+      background:
+        radial-gradient(circle at 12% -10%, rgba(61, 190, 154, 0.35), transparent 26rem),
+        var(--bg);
       color: var(--ink);
       font-family: Outfit, "Segoe UI", sans-serif;
-      line-height: 1.5;
     }
-    main {
-      width: min(40rem, calc(100% - 2rem));
+    .hero {
+      padding: 3.2rem 1.25rem 1.4rem;
+    }
+    .hero-inner, .work {
+      width: min(58rem, 100%);
       margin: 0 auto;
-      padding: 4.5rem 0 3rem;
     }
-    p.kicker {
-      margin: 0;
+    .mark {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.55rem;
+      margin: 0 0 1.1rem;
       color: var(--accent);
       font-size: 0.78rem;
-      font-weight: 600;
-      letter-spacing: 0.08em;
+      font-weight: 700;
+      letter-spacing: 0.14em;
       text-transform: uppercase;
     }
-    h1 {
-      margin: 0.4rem 0 0.6rem;
-      font-family: Newsreader, Georgia, serif;
-      font-size: clamp(2.4rem, 6vw, 3.6rem);
-      font-weight: 650;
-      letter-spacing: -0.03em;
-      line-height: 1.05;
+    .mark i {
+      width: 0.55rem;
+      height: 0.55rem;
+      border-radius: 50%;
+      background: var(--accent);
+      display: block;
     }
-    .intro { margin: 0 0 1.6rem; color: var(--muted); max-width: 36rem; }
-    ol { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.7rem; }
+    h1 {
+      margin: 0;
+      font-size: clamp(4.2rem, 12vw, 7.4rem);
+      line-height: 0.86;
+      letter-spacing: -0.055em;
+      font-weight: 700;
+    }
+    .who {
+      margin: 1rem 0 0;
+      font-size: 1rem;
+      font-weight: 500;
+      color: var(--muted);
+    }
+    .intro {
+      max-width: 34rem;
+      margin: 0.7rem 0 0;
+      color: #31463d;
+      font-size: 1.05rem;
+    }
+    .work { padding: 0.4rem 1.25rem 3rem; }
+    ol {
+      list-style: none;
+      margin: 1.4rem 0 0;
+      padding: 0;
+      display: grid;
+      gap: 0.8rem;
+    }
     li a, li span.row {
       display: grid;
       grid-template-columns: auto 1fr auto;
-      gap: 0.8rem;
+      gap: 0.15rem 0.9rem;
       align-items: center;
-      padding: 0.9rem 1rem;
+      min-height: 5.4rem;
+      padding: 1rem 1.1rem;
       background: var(--card);
       border: 1px solid var(--line);
-      border-radius: 1rem;
+      border-radius: 1.15rem;
       color: inherit;
       text-decoration: none;
+      box-shadow: 0 10px 28px rgba(16, 36, 28, 0.04);
     }
-    li a:hover { border-color: var(--accent); }
-    .label { display: grid; }
-    .label strong { font-weight: 600; }
-    .label em { font-style: normal; color: var(--muted); font-size: 0.95rem; }
-    .num { font-variant-numeric: tabular-nums; font-weight: 600; }
-    .go { color: var(--accent); font-weight: 600; font-size: 0.92rem; }
-    .wait { color: var(--muted); font-size: 0.92rem; }
+    li a { border-color: #b7d4c6; }
+    li a:hover { border-color: var(--accent); transform: translateY(-1px); }
+    .num {
+      grid-row: span 2;
+      font-size: 0.95rem;
+      font-weight: 700;
+      color: var(--accent);
+    }
+    strong { font-size: 1.08rem; }
+    em {
+      grid-column: 2;
+      font-style: normal;
+      color: var(--muted);
+      font-size: 0.92rem;
+    }
+    .go, .wait { grid-row: span 2; justify-self: end; font-weight: 600; font-size: 0.92rem; }
+    .go { color: var(--accent); }
+    .wait { color: #8a978f; }
+    @media (min-width: 760px) {
+      ol { grid-template-columns: 1fr 1fr; }
+    }
   </style>
 </head>
 <body>
-  <main>
-    <p class="kicker">Full stack web development internship</p>
-    <h1>Abdullah Zafar</h1>
-    <p class="intro">Project work for the four-week internship. Each task has its own folder on this site.</p>
+  <header class="hero">
+    <div class="hero-inner">
+      <p class="mark"><i></i> Full stack internship</p>
+      <h1>Datheon</h1>
+      <p class="who">Abdullah Zafar</p>
+      <p class="intro">Four project builds for the internship. Open a live task, or come back when the next one is ready.</p>
+    </div>
+  </header>
+  <main class="work">
     <ol>
       <li>
         <a href="task-01-portfolio/">
           <span class="num">01</span>
-          <span class="label"><strong>Personal portfolio</strong><em>Live</em></span>
+          <strong>Personal portfolio</strong>
+          <em>Live</em>
           <span class="go">Open</span>
         </a>
       </li>
       <li>
         <a href="task-02-task-manager/">
           <span class="num">02</span>
-          <span class="label"><strong>Task manager</strong><em>Live</em></span>
+          <strong>Task manager</strong>
+          <em>Live</em>
           <span class="go">Open</span>
         </a>
       </li>
       <li>
         <span class="row">
           <span class="num">03</span>
-          <span class="label"><strong>Weather search</strong><em>Scheduled</em></span>
+          <strong>Weather search</strong>
+          <em>Scheduled</em>
           <span class="wait">Soon</span>
         </span>
       </li>
       <li>
         <span class="row">
           <span class="num">04</span>
-          <span class="label"><strong>Product store</strong><em>Scheduled</em></span>
+          <strong>Product store</strong>
+          <em>Scheduled</em>
           <span class="wait">Soon</span>
         </span>
       </li>
