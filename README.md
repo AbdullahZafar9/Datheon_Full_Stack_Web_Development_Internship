@@ -12,6 +12,6 @@ A one-page portfolio with semantic HTML, a responsive layout, a light and dark t
 
 Open `task-01-portfolio/index.html` in a browser.
 
-Deploy this repository on Vercel with the root directory set to `task-01-portfolio`.
+The Vercel project uses this repository root. The portfolio is served at `/task-01-portfolio/`.
 
-Live site: not deployed yet.
+Live site: https://datheon-full-stack-web-development-tau.vercel.app/
