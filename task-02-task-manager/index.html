@@ -7,7 +7,7 @@
   <meta name="description" content="A task list with categories, due dates, filters, and browser storage.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,650&family=Outfit:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
@@ -15,10 +15,7 @@
 
   <main class="app">
     <header class="top">
-      <div>
-        <p class="kicker">Abdullah Zafar</p>
-        <h1>Tasks</h1>
-      </div>
+      <h1>Tasks</h1>
       <p id="summary" class="summary">No open tasks</p>
     </header>
 
@@ -60,8 +57,10 @@
       </div>
     </div>
 
-    <p id="empty" class="empty" hidden>Nothing here yet.</p>
-    <ul id="task-list" class="list"></ul>
+    <section class="board">
+      <p id="empty" class="empty" hidden>Nothing here yet.</p>
+      <ul id="task-list" class="list"></ul>
+    </section>
   </main>
 
   <dialog id="edit-dialog" aria-labelledby="edit-title">
