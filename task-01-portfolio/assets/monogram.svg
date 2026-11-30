@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 380" role="img" aria-labelledby="title desc">
+  <title id="title">Monogram</title>
+  <desc id="desc">Initials A and Z on a warm paper background</desc>
+  <rect width="320" height="380" rx="28" fill="#f7f1e6"/>
+  <rect x="18" y="18" width="284" height="344" rx="18" fill="none" stroke="#1f6a52" stroke-width="2"/>
+  <path d="M70 250 L124 118 H156 L210 250 H176 L166 220 H114 L104 250 Z M124 196 H156 L140 148 Z" fill="#1f6a52"/>
+  <path d="M186 168 H258 V192 L214 232 H258 V256 H186 V232 L230 192 H186 Z" fill="#c45c26"/>
+</svg>

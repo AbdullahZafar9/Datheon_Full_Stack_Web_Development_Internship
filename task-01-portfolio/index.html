@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Abdullah Zafar — Developer Portfolio</title>
+  <meta name="description" content="Portfolio of Abdullah Zafar, a computer science graduate in Punjab. React, Next.js, and TypeScript projects.">
+  <link rel="icon" href="assets/monogram.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,500;6..72,650&family=Outfit:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <script>
+    (function () {
+      var saved = localStorage.getItem("theme");
+      var theme = saved || (window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+      document.documentElement.setAttribute("data-theme", theme);
+    })();
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#top">
+        <img class="brand-mark" src="assets/portrait.jpg" width="72" height="72" alt="">
+        <span class="brand-name">Abdullah Zafar</span>
+      </a>
+
+      <nav id="site-nav" aria-label="Page">
+        <ul>
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#resume">Resume</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-tools">
+        <button id="theme-toggle" type="button" aria-pressed="false" aria-label="Switch to dark theme">
+          <span class="theme-label">Light</span>
+        </button>
+        <button id="nav-toggle" class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+          <span class="nav-toggle-lines" aria-hidden="true"></span>
+          <span class="nav-toggle-text">Menu</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top">
+      <div class="wrap hero-grid">
+        <div>
+          <p class="eyebrow">Full-Stack Web Engineer · Punjab, Pakistan</p>
+          <h1>Abdullah Zafar</h1>
+          <p class="lede">Computer science graduate from Sir Syed CASE Institute of Technology. I build web applications with React, Next.js, and TypeScript, and I use Supabase and PostgreSQL when a product needs a database or live updates.</p>
+          <div class="hero-actions">
+            <a class="button" href="#projects">View projects</a>
+            <a class="button button-ghost" href="assets/Abdullah-Zafar-CV.pdf" download>Download CV</a>
+            <a class="button button-ghost" href="#contact">Contact</a>
+          </div>
+        </div>
+
+        <figure class="portrait hero-portrait">
+          <img src="assets/portrait.jpg" width="640" height="760" alt="Portrait of Abdullah Zafar">
+        </figure>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="wrap about-grid">
+        <div>
+          <header class="section-head">
+            <p>01</p>
+            <h2>About</h2>
+          </header>
+          <p>Computer Science graduate with hands-on experience engineering high-performance web systems and multi-tenant distributed applications. Technical expertise spans Next.js, React, TypeScript, and real-time backend infrastructures utilizing Supabase (PostgreSQL and RLS). Proven track record deploying production-ready SaaS architectures, designing advanced client-side motion physics, and optimizing cloud media pipelines for zero-latency user experiences.</p>
+          <ul class="fact-list">
+            <li><strong>Degree</strong> BSCS, 2021–2025</li>
+            <li><strong>Based</strong> Punjab, Pakistan</li>
+            <li><strong>GitHub</strong> <a href="https://github.com/AbdullahZafar9" target="_blank" rel="noopener noreferrer">AbdullahZafar9</a></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills">
+      <div class="wrap">
+        <header class="section-head">
+          <p>02</p>
+          <h2>Skills</h2>
+        </header>
+        <p class="section-intro">The tools I use on the projects below.</p>
+        <ul class="skill-grid">
+          <li>
+            <h3>JavaScript and TypeScript</h3>
+            <p>Everyday language for interfaces, from this page to the Next.js apps.</p>
+          </li>
+          <li>
+            <h3>React and Next.js</h3>
+            <p>Component UI and deployed sites for Vignette, SingleCart, and Urban Bites.</p>
+          </li>
+          <li>
+            <h3>HTML and CSS</h3>
+            <p>Semantic pages, responsive layout, and Tailwind on the larger apps.</p>
+          </li>
+          <li>
+            <h3>Supabase and PostgreSQL</h3>
+            <p>Database, auth, and live updates, with row-level rules between stores.</p>
+          </li>
+          <li>
+            <h3>Git and GitHub</h3>
+            <p>Version control at github.com/AbdullahZafar9.</p>
+          </li>
+          <li>
+            <h3>Flutter and Firebase</h3>
+            <p>Used on Skin Vision, my final-year mobile app.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="projects">
+      <div class="wrap">
+        <header class="section-head">
+          <p>03</p>
+          <h2>Projects</h2>
+        </header>
+        <p class="section-intro">Shipped work from my degree and practice.</p>
+
+        <div class="project-grid">
+          <article class="project">
+            <div class="preview preview-folio" aria-hidden="true">
+              <div class="preview-bar"><i></i><i></i><i></i></div>
+              <div class="preview-block"></div>
+              <div class="preview-lines"><span></span><span></span><span></span></div>
+            </div>
+            <div class="project-body">
+              <p class="status status-current">Live</p>
+              <h3>Vignette</h3>
+              <p>An editorial photography site. Scroll drives the layout, and images are delivered in modern formats.</p>
+              <button type="button" class="text-button" data-open-project>View details</button>
+            </div>
+            <div class="project-more" hidden>
+              <p>Vignette is a photography archive built as a visual site. Sections pin and scale as you scroll, and the image pipeline serves AVIF and WebP from a CDN.</p>
+              <p class="stack">Next.js, React, TypeScript, Tailwind CSS</p>
+              <a href="https://vignette-archive.vercel.app" target="_blank" rel="noopener noreferrer">Open live site</a>
+            </div>
+          </article>
+
+          <article class="project">
+            <div class="preview preview-tasks" aria-hidden="true">
+              <div class="preview-bar"><i></i><i></i><i></i></div>
+              <ul class="preview-checks">
+                <li></li>
+                <li></li>
+                <li></li>
+              </ul>
+            </div>
+            <div class="project-body">
+              <p class="status status-current">Live</p>
+              <h3>SingleCart</h3>
+              <p>One cart across more than one store, with live order updates for each shop.</p>
+              <button type="button" class="text-button" data-open-project>View details</button>
+            </div>
+            <div class="project-more" hidden>
+              <p>SingleCart is a multi-store shop. A customer can collect products from separate stores and check out once. Order status updates live, and Postgres row-level security keeps each store's data apart.</p>
+              <p class="stack">React, Supabase, PostgreSQL, CSS</p>
+              <a href="https://singlecart.vercel.app" target="_blank" rel="noopener noreferrer">Open live site</a>
+            </div>
+          </article>
+
+          <article class="project">
+            <div class="preview preview-weather" aria-hidden="true">
+              <div class="preview-bar"><i></i><i></i><i></i></div>
+              <div class="preview-temp">23°</div>
+              <div class="preview-lines"><span></span><span></span></div>
+            </div>
+            <div class="project-body">
+              <p class="status status-current">Live</p>
+              <h3>Urban Bites</h3>
+              <p>A cafe site with menu search, custom drinks, table booking, and a light and dark theme.</p>
+              <button type="button" class="text-button" data-open-project>View details</button>
+            </div>
+            <div class="project-more" hidden>
+              <p>Urban Bites is a dining site. The menu can be filtered, drinks pick up options and a price, and a table booking stores the party size, date, and seating choice. The cart stays in the browser.</p>
+              <p class="stack">React, Supabase, CSS, localStorage</p>
+              <a href="https://urbanbites-app.vercel.app" target="_blank" rel="noopener noreferrer">Open live site</a>
+            </div>
+          </article>
+
+          <article class="project">
+            <div class="preview preview-store" aria-hidden="true">
+              <div class="preview-bar"><i></i><i></i><i></i></div>
+              <div class="preview-grid"><span></span><span></span><span></span><span></span></div>
+            </div>
+            <div class="project-body">
+              <p class="status">Final year project</p>
+              <h3>Skin Vision</h3>
+              <p>A Flutter app that sends a skin photo for analysis and keeps a history of results.</p>
+              <button type="button" class="text-button" data-open-project>View details</button>
+            </div>
+            <div class="project-more" hidden>
+              <p>Skin Vision is my final-year mobile project. The app takes a photo, sends it to a remote model, stores the result, and can list nearby doctors from the user's location.</p>
+              <p class="stack">Flutter, Dart, Firebase</p>
+              <p class="link-note">No public web demo. This one is a mobile app.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="resume">
+      <div class="wrap">
+        <header class="section-head">
+          <p>04</p>
+          <h2>Resume</h2>
+        </header>
+        <p class="section-intro">Education, skills, and selected project work. The PDF is the same CV, ready to download.</p>
+        <div class="hero-actions resume-actions">
+          <a class="button" href="assets/Abdullah-Zafar-CV.pdf" download>Download CV</a>
+          <a class="button button-ghost" href="assets/Abdullah-Zafar-CV.pdf" target="_blank" rel="noopener noreferrer">Open CV</a>
+        </div>
+
+        <article class="resume-sheet">
+          <header class="resume-top">
+            <div>
+              <h3>Abdullah Zafar</h3>
+              <p>Full-Stack Web Engineer</p>
+            </div>
+            <ul>
+              <li><a href="mailto:qazia7513@gmail.com">qazia7513@gmail.com</a></li>
+              <li><a href="tel:+923404352505">+92 340 4352505</a></li>
+              <li>Punjab, Pakistan</li>
+              <li><a href="https://github.com/AbdullahZafar9" target="_blank" rel="noopener noreferrer">github.com/AbdullahZafar9</a></li>
+            </ul>
+          </header>
+
+          <div class="resume-block">
+            <h4>Education</h4>
+            <p><strong>Bachelor of Science in Computer Science</strong></p>
+            <p>Sir Syed CASE Institute of Technology, Islamabad · 2021–2025</p>
+          </div>
+
+          <div class="resume-block">
+            <h4>Skills</h4>
+            <ul class="chip-list">
+              <li>JavaScript</li>
+              <li>TypeScript</li>
+              <li>React</li>
+              <li>Next.js</li>
+              <li>HTML and CSS</li>
+              <li>Tailwind CSS</li>
+              <li>Supabase</li>
+              <li>PostgreSQL</li>
+              <li>Firebase</li>
+              <li>Flutter</li>
+              <li>Git</li>
+            </ul>
+          </div>
+
+          <div class="resume-block">
+            <h4>Selected projects</h4>
+            <ul class="resume-list">
+              <li>
+                <strong>Vignette</strong>
+                <span>Photography site with a scroll-driven layout and modern image delivery. Next.js, React, TypeScript.</span>
+              </li>
+              <li>
+                <strong>SingleCart</strong>
+                <span>One cart across more than one store, with live order updates. React, Supabase, PostgreSQL.</span>
+              </li>
+              <li>
+                <strong>Urban Bites</strong>
+                <span>Cafe site with menu search, custom drinks, and table booking. React, Supabase.</span>
+              </li>
+              <li>
+                <strong>Skin Vision</strong>
+                <span>Final-year Flutter app that sends a skin photo for analysis and keeps a history of results.</span>
+              </li>
+            </ul>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="wrap contact-grid">
+        <div>
+          <header class="section-head">
+            <p>05</p>
+            <h2>Contact</h2>
+          </header>
+          <p>Send a note and your email app will open with the message filled in.</p>
+          <ul class="contact-links">
+            <li><a id="contact-email" href="mailto:qazia7513@gmail.com">qazia7513@gmail.com</a></li>
+            <li><a href="tel:+923404352505">+92 340 4352505</a></li>
+            <li><a href="https://github.com/AbdullahZafar9" target="_blank" rel="noopener noreferrer">github.com/AbdullahZafar9</a></li>
+            <li>Punjab, Pakistan</li>
+          </ul>
+        </div>
+
+        <form id="contact-form">
+          <label>
+            Name
+            <input name="name" type="text" autocomplete="name" required>
+          </label>
+          <label>
+            Email
+            <input name="email" type="email" autocomplete="email" required>
+          </label>
+          <label>
+            Message
+            <textarea name="message" rows="5" minlength="10" required></textarea>
+          </label>
+          <button class="button" type="submit">Send email</button>
+          <p id="form-note" role="status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p>Abdullah Zafar · <span id="year">2026</span></p>
+      <a href="assets/Abdullah-Zafar-CV.pdf" download>CV</a>
+      <a href="https://github.com/AbdullahZafar9" target="_blank" rel="noopener noreferrer">GitHub</a>
+      <a href="#top">Back to top</a>
+    </div>
+  </footer>
+
+  <dialog id="project-dialog" aria-labelledby="dialog-title">
+    <div class="dialog-card">
+      <button type="button" class="dialog-close" data-close-dialog>Close</button>
+      <p id="dialog-status" class="status"></p>
+      <h3 id="dialog-title"></h3>
+      <p id="dialog-copy"></p>
+      <p id="dialog-stack" class="stack"></p>
+      <div id="dialog-action"></div>
+    </div>
+  </dialog>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
