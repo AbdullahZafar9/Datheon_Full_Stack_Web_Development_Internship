@@ -3,88 +3,94 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Task manager — Abdullah Zafar</title>
-  <meta name="description" content="A task list with categories, due dates, filters, and browser storage.">
+  <title>Daybook — Abdullah Zafar</title>
+  <meta name="description" content="Daybook, a calm task list with an overview, due dates, categories, and a light and dark theme.">
+  <script>
+    (function () {
+      var theme = localStorage.getItem("task-manager.theme");
+      if (theme !== "light" && theme !== "dark") {
+        theme = window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+      }
+      document.documentElement.dataset.theme = theme;
+    })();
+  </script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
-  <a class="skip-link" href="#task-list">Skip to tasks</a>
+  <div class="orb orb-a" aria-hidden="true"></div>
+  <div class="orb orb-b" aria-hidden="true"></div>
+  <a class="skip-link" href="#stage">Skip to tasks</a>
 
-  <main class="app">
-    <header class="top">
-      <h1>Tasks</h1>
-      <p id="summary" class="summary">No open tasks</p>
-    </header>
+  <div class="shell">
+    <button id="scrim" class="scrim" type="button" aria-label="Close menu"></button>
+    <aside class="side" id="side">
+      <div class="side-top">
+        <p class="brand">Daybook</p>
+      </div>
+      <nav id="nav" aria-label="Views"></nav>
+    </aside>
 
-    <form id="task-form" class="composer">
-      <label class="grow">
-        <span>Task</span>
+    <main class="workspace">
+      <header class="bar">
+        <div class="bar-copy">
+          <div class="title-row">
+            <button id="menu-toggle" class="arrow" type="button" aria-expanded="true" aria-controls="side" aria-label="Hide menu">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.5 5.5 8 12l6.5 6.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+            <div>
+              <p id="today-label" class="today-label"></p>
+              <h1 id="heading">Daybook</h1>
+              <p id="lede" class="lede"></p>
+            </div>
+          </div>
+        </div>
+        <div class="bar-tools">
+          <label class="search">
+            <span class="visually-hidden">Search tasks</span>
+            <input id="search" type="search" placeholder="Search tasks">
+          </label>
+          <button id="theme-toggle" class="arrow" type="button" aria-label="Switch to dark theme">
+            <svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5 5l1.6 1.6M17.4 17.4 19 19M19 5l-1.6 1.6M6.6 17.4 5 19" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+            <svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M16 3.2A8.5 8.5 0 1 0 20.8 15 7 7 0 0 1 16 3.2z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+          </button>
+          <button id="new-task" class="primary" type="button">New task</button>
+        </div>
+      </header>
+      <div id="stage"></div>
+    </main>
+  </div>
+
+  <dialog id="editor" class="editor" aria-labelledby="editor-title">
+    <form id="editor-form" method="dialog">
+      <h2 id="editor-title">New task</h2>
+      <label>
+        Title
         <input name="title" type="text" maxlength="140" required placeholder="What needs doing?">
       </label>
       <label>
-        <span>Category</span>
-        <select name="category">
-          <option>Work</option>
-          <option>Personal</option>
-          <option>Study</option>
-        </select>
+        Notes
+        <textarea name="notes" maxlength="400" rows="3" placeholder="Optional detail"></textarea>
       </label>
-      <label>
-        <span>Due</span>
-        <input name="due" type="date">
-      </label>
-      <button class="add" type="submit">Add task</button>
-    </form>
-
-    <div class="toolbar">
-      <label class="search">
-        <span class="visually-hidden">Search tasks</span>
-        <input id="search" type="search" placeholder="Search">
-      </label>
-      <div class="filters" role="group" aria-label="Status">
-        <button type="button" data-status="all" aria-pressed="true">All</button>
-        <button type="button" data-status="active" aria-pressed="false">Active</button>
-        <button type="button" data-status="done" aria-pressed="false">Completed</button>
+      <div class="split">
+        <label>
+          Category
+          <select name="category">
+            <option>Work</option>
+            <option>Personal</option>
+            <option>Study</option>
+          </select>
+        </label>
+        <label>
+          Due
+          <input name="due" type="date">
+        </label>
       </div>
-      <div class="filters" role="group" aria-label="Category">
-        <button type="button" data-category="all" aria-pressed="true">Any</button>
-        <button type="button" data-category="Work" aria-pressed="false">Work</button>
-        <button type="button" data-category="Personal" aria-pressed="false">Personal</button>
-        <button type="button" data-category="Study" aria-pressed="false">Study</button>
-      </div>
-    </div>
-
-    <section class="board">
-      <p id="empty" class="empty" hidden>Nothing here yet.</p>
-      <ul id="task-list" class="list"></ul>
-    </section>
-  </main>
-
-  <dialog id="edit-dialog" aria-labelledby="edit-title">
-    <form id="edit-form" method="dialog">
-      <h2 id="edit-title">Edit task</h2>
-      <label>
-        Task
-        <input name="title" type="text" maxlength="140" required>
-      </label>
-      <label>
-        Category
-        <select name="category">
-          <option>Work</option>
-          <option>Personal</option>
-          <option>Study</option>
-        </select>
-      </label>
-      <label>
-        Due
-        <input name="due" type="date">
-      </label>
       <div class="dialog-actions">
-        <button type="button" class="ghost" id="cancel-edit">Cancel</button>
-        <button type="submit" class="add">Save</button>
+        <button type="button" class="quiet" id="cancel-edit">Cancel</button>
+        <button type="submit" class="primary" id="save-task">Add task</button>
       </div>
     </form>
   </dialog>

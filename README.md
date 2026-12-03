@@ -20,7 +20,7 @@ Live page: https://datheon-full-stack-web-development-tau.vercel.app/task-01-por
 
 Path: `task-02-task-manager`
 
-A task list with create, edit, delete, categories, due dates, search, status filters, drag reordering, and browser storage so tasks stay after a refresh.
+Daybook is a task list with an overview, a menu that opens and closes, and a light and dark theme. It still has create, edit, delete, categories, due dates, search, drag reordering, and browser storage.
 
 Live page: https://datheon-full-stack-web-development-tau.vercel.app/task-02-task-manager/
 
