@@ -23,3 +23,11 @@ Path: `task-02-task-manager`
 A task list with create, edit, delete, categories, due dates, search, status filters, drag reordering, and browser storage so tasks stay after a refresh.
 
 Live page: https://datheon-full-stack-web-development-tau.vercel.app/task-02-task-manager/
+
+## Task 3 — Weather search
+
+Path: `task-03-weather`
+
+Opens with the weather at the visitor’s location, and a separate search for any city. Shows live temperature, conditions, humidity, wind, pressure, and a five-day forecast from OpenWeatherMap, with a loading state and a message when the city is unknown.
+
+Live page: https://datheon-full-stack-web-development-tau.vercel.app/task-03-weather/

@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Weather — Abdullah Zafar</title>
+  <meta name="description" content="Search any city for live temperature, conditions, and a five-day forecast.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,560;9..144,650&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="sky" data-sky="idle">
+  <a class="skip-link" href="#search-form">Skip to search</a>
+
+  <main class="app">
+    <header class="top">
+      <p class="mark">Climate telemetry</p>
+      <h1>Weather</h1>
+      <p class="lede">Local weather loads when this page opens. Search any other city below.</p>
+    </header>
+
+    <form id="search-form" class="search" role="search">
+      <label class="field">
+        <span class="visually-hidden">City</span>
+        <input id="city" name="city" type="search" autocomplete="off" placeholder="Lahore, Tokyo, Reykjavik…" required>
+      </label>
+      <button id="search-button" type="submit">Search</button>
+    </form>
+
+    <p id="status" class="status" role="status" hidden></p>
+
+    <section id="result" class="result" hidden>
+      <article class="now" aria-live="polite">
+        <div class="now-top">
+          <p id="place" class="place"></p>
+          <p id="today" class="today"></p>
+        </div>
+        <div class="now-main">
+          <div class="now-copy">
+            <p class="temp"><span id="temp"></span><span class="unit">°C</span></p>
+            <p id="condition" class="condition"></p>
+          </div>
+          <div id="icon"></div>
+        </div>
+        <ul class="metrics">
+          <li><span>Feels like</span><strong id="feels"></strong></li>
+          <li><span>Humidity</span><strong id="humidity"></strong></li>
+          <li><span>Wind</span><strong id="wind"></strong></li>
+          <li><span>Pressure</span><strong id="pressure"></strong></li>
+        </ul>
+      </article>
+
+      <section class="ahead" aria-labelledby="forecast-title">
+        <h2 id="forecast-title">Five-day forecast</h2>
+        <ol id="forecast" class="forecast"></ol>
+      </section>
+    </section>
+  </main>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

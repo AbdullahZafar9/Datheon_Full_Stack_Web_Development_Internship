@@ -65,12 +65,6 @@
       font-weight: 500;
       color: var(--muted);
     }
-    .intro {
-      max-width: 34rem;
-      margin: 0.7rem 0 0;
-      color: #31463d;
-      font-size: 1.05rem;
-    }
     .work { padding: 0.4rem 1.25rem 3rem; }
     ol {
       list-style: none;
@@ -83,7 +77,7 @@
       display: grid;
       grid-template-columns: auto 1fr auto;
       gap: 0.15rem 0.9rem;
-      align-items: center;
+      align-items: start;
       min-height: 5.4rem;
       padding: 1rem 1.1rem;
       background: var(--card);
@@ -96,19 +90,20 @@
     li a { border-color: #b7d4c6; }
     li a:hover { border-color: var(--accent); transform: translateY(-1px); }
     .num {
-      grid-row: span 2;
+      padding-top: 0.18rem;
       font-size: 0.95rem;
       font-weight: 700;
       color: var(--accent);
     }
-    strong { font-size: 1.08rem; }
+    .copy { display: grid; gap: 0.15rem; }
+    strong { font-size: 1.05rem; }
     em {
-      grid-column: 2;
       font-style: normal;
       color: var(--muted);
-      font-size: 0.92rem;
+      font-size: 0.9rem;
+      line-height: 1.35;
     }
-    .go, .wait { grid-row: span 2; justify-self: end; font-weight: 600; font-size: 0.92rem; }
+    .go, .wait { align-self: center; justify-self: end; font-weight: 600; font-size: 0.92rem; }
     .go { color: var(--accent); }
     .wait { color: #8a978f; }
     @media (min-width: 760px) {
@@ -122,7 +117,6 @@
       <p class="mark"><i></i> Full stack internship</p>
       <h1>Datheon</h1>
       <p class="who">Abdullah Zafar</p>
-      <p class="intro">Four project builds for the internship. Open a live task, or come back when the next one is ready.</p>
     </div>
   </header>
   <main class="work">
@@ -130,32 +124,28 @@
       <li>
         <a href="task-01-portfolio/">
           <span class="num">01</span>
-          <strong>Personal portfolio</strong>
-          <em>Live</em>
+          <span class="copy"><strong>Personal portfolio</strong><em>A one-page site with projects, a resume, and a light and dark theme.</em></span>
           <span class="go">Open</span>
         </a>
       </li>
       <li>
         <a href="task-02-task-manager/">
           <span class="num">02</span>
-          <strong>Task manager</strong>
-          <em>Live</em>
+          <span class="copy"><strong>Task manager</strong><em>Add, edit, and filter tasks. They stay saved in the browser.</em></span>
+          <span class="go">Open</span>
+        </a>
+      </li>
+      <li>
+        <a href="task-03-weather/">
+          <span class="num">03</span>
+          <span class="copy"><strong>Weather search</strong><em>Opens with local weather, then search any city for a five-day forecast.</em></span>
           <span class="go">Open</span>
         </a>
       </li>
       <li>
         <span class="row">
-          <span class="num">03</span>
-          <strong>Weather search</strong>
-          <em>Scheduled</em>
-          <span class="wait">Soon</span>
-        </span>
-      </li>
-      <li>
-        <span class="row">
           <span class="num">04</span>
-          <strong>Product store</strong>
-          <em>Scheduled</em>
+          <span class="copy"><strong>Product store</strong><em>Browse products, filter categories, and manage a cart.</em></span>
           <span class="wait">Soon</span>
         </span>
       </li>
