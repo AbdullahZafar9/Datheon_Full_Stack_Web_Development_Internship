@@ -12,7 +12,7 @@ Live site: https://datheon-full-stack-web-development-tau.vercel.app/
 
 Path: `task-01-portfolio`
 
-A one-page portfolio with semantic HTML, a responsive layout, a light and dark theme, a mobile menu, smooth scrolling, project detail dialogs, and a downloadable CV.
+A one-page portfolio with semantic HTML, a responsive layout, a light and dark theme, a left-side mobile menu that closes after a choice, smooth scrolling, project detail dialogs, and a downloadable CV.
 
 Live page: https://datheon-full-stack-web-development-tau.vercel.app/task-01-portfolio/
 

@@ -1,6 +1,7 @@
 const themeToggle = document.querySelector("#theme-toggle");
 const navToggle = document.querySelector("#nav-toggle");
 const nav = document.querySelector("#site-nav");
+const navScrim = document.querySelector("#nav-scrim");
 const dialog = document.querySelector("#project-dialog");
 const form = document.querySelector("#contact-form");
 const formNote = document.querySelector("#form-note");
@@ -25,15 +26,21 @@ themeToggle.addEventListener("click", () => {
 
 syncThemeButton();
 
+function setNav(open) {
+  nav.classList.toggle("is-open", open);
+  navToggle.setAttribute("aria-expanded", String(open));
+  navScrim.hidden = !open;
+}
+
 function closeNav() {
-  nav.classList.remove("is-open");
-  navToggle.setAttribute("aria-expanded", "false");
+  setNav(false);
 }
 
 navToggle.addEventListener("click", () => {
-  const open = nav.classList.toggle("is-open");
-  navToggle.setAttribute("aria-expanded", String(open));
+  setNav(!nav.classList.contains("is-open"));
 });
+
+navScrim.addEventListener("click", closeNav);
 
 nav.querySelectorAll("a").forEach((link) => {
   link.addEventListener("click", closeNav);
